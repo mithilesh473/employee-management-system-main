@@ -1,17 +1,9 @@
 # DealsDray - Internship MERN Machine Test
 
 
-## Deployed links
 
-- [Github repo](https://github.com/saiabhiramjaini/DealsDray)
 
-- [Youtube video](https://youtu.be/C5k6brZKMOs)
 
-- [Client Link](https://dealsdray.abhiramverse.tech/)
-
-- [NPM Package Link](https://www.npmjs.com/package/@abhiram2k03/dealsdray-common)
-
-- [API link](https://server-dealsdray.abhiramverse.tech/)
 
 ## Tech Stack
 
@@ -46,9 +38,7 @@
 
 ## Client Structure
 
-### Link 
 
-- [Client Link](https://dealsdray.abhiramverse.tech/)
 
 ### Folder Structure
 
